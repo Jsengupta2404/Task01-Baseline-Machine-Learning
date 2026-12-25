@@ -120,11 +120,13 @@ $$
 \text{Accuracy} = \frac{14}{36} \times 100
 $$
 
-Therefore:
+
+Therefore, the baseline accuracy is:
 
 $$
-\boxed{\text{Accuracy} = 38.89\%}
+\text{Accuracy} = 38.89\%
 $$
+
 
 
 ## 🔍 5. Interpretation of Results
