@@ -105,23 +105,27 @@ It does not learn patterns from the chemical features. Its purpose is to establi
 
 ![Baseline Performance](baseline_performance.png)
 
+
 ### Accuracy Calculation
 
 Accuracy measures the proportion of correctly classified observations among all test observations.
 
-\[
-Accuracy = \frac{Correct\ Predictions}{Total\ Predictions}
-\]
+$$
+\text{Accuracy} = \frac{\text{Correct Predictions}}{\text{Total Predictions}} \times 100
+$$
 
-\[
-Accuracy = \frac{14}{36} \times 100
-\]
+Substituting the observed values:
 
-\[
-\boxed{Accuracy = 38.89\%}
-\]
+$$
+\text{Accuracy} = \frac{14}{36} \times 100
+$$
 
----
+Therefore:
+
+$$
+\boxed{\text{Accuracy} = 38.89\%}
+$$
+
 
 ## 🔍 5. Interpretation of Results
 
